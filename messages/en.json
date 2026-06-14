@@ -1,0 +1,53 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "loading": "Loading",
+    "noResults": "No results",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "members": "Members",
+    "events": "Events",
+    "billing": "Billing",
+    "attendance": "Attendance",
+    "announcements": "Announcements",
+    "settings": "Settings",
+    "portal": "Portal"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot password?",
+    "resetPassword": "Reset password"
+  },
+  "errors": {
+    "required": "This field is required.",
+    "invalidEmail": "Please enter a valid email address.",
+    "unauthorized": "You are not authorized to do that.",
+    "notFound": "The requested page was not found.",
+    "serverError": "A server error occurred.",
+    "somethingWentWrong": "Something went wrong. Please try again."
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "treasurer": "Treasurer",
+    "coach": "Coach",
+    "instructor": "Instructor",
+    "member": "Member",
+    "parent": "Parent",
+    "auditor": "Auditor"
+  }
+}

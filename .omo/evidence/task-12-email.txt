@@ -1,0 +1,5 @@
+Implemented Resend email setup for Task 12.
+- Installed `resend` package.
+- Added `src/lib/email/index.ts` with `sendEmail()` and template exports.
+- Added 5 React email templates under `src/lib/email/templates/`.
+- Added `.env.local` with `RESEND_API_KEY=RE_PLACEHOLDER`.

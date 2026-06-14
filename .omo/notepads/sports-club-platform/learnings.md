@@ -1,0 +1,2 @@
+- Task 7 test infra: Bun's test runner picked up Playwright specs, so `bunfig.toml` needed `test.root = "./__tests__"` to keep `bun test` green.
+- Playwright on ubuntu26.04 required `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64` plus local/shared libs (`libnspr4`, `libnss3`, `libasound2`) for Chromium to launch.

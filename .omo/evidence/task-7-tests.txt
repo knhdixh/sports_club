@@ -1,0 +1,4 @@
+Bun test: pass
+Playwright test: pass
+Packages added: vitest, @testing-library/react, @testing-library/jest-dom, jsdom, @vitejs/plugin-react, @playwright/test
+Files added: vitest.config.ts, playwright.config.ts, src/test/setup.ts, src/test/utils.tsx, src/test/factories.ts, __tests__/dummy.test.ts, e2e/homepage.spec.ts, .github/workflows/ci.yml, bunfig.toml

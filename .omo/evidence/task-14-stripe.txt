@@ -1,0 +1,6 @@
+Task 14 Stripe setup
+
+- Installed: stripe
+- Created: src/lib/stripe/index.ts
+- Created: src/app/api/webhooks/stripe/route.ts
+- Added: .env.local Stripe variables
