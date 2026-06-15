@@ -1,2 +1,5 @@
 - Task 7 test infra: Bun's test runner picked up Playwright specs, so `bunfig.toml` needed `test.root = "./__tests__"` to keep `bun test` green.
 - Playwright on ubuntu26.04 required `PLAYWRIGHT_HOST_PLATFORM_OVERRIDE=ubuntu24.04-x64` plus local/shared libs (`libnspr4`, `libnss3`, `libasound2`) for Chromium to launch.
+- Supabase local dev uses `supabase/config.toml` with project id `sports-club-local`, API port `54321`, and Studio port `54323`.
+- `supabase/seed.sql` is the reset-time seed template for demo club data.
+- Next.js 14 scaffold is stable with Bun when `tsconfig.json` has `baseUrl: "."`, `@/*` -> `src/*`, and a minimal App Router layout/page.

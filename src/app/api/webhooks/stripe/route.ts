@@ -3,7 +3,6 @@ import Stripe from 'stripe';
 import { constructWebhookEvent } from '@/lib/stripe';
 
 export const dynamic = 'force-dynamic';
-export const config = { api: { bodyParser: false } };
 
 export async function POST(request: Request) {
   try {

@@ -1,0 +1,4 @@
+Supabase project scaffolded locally.
+Files: supabase/config.toml, supabase/migrations/00000_init_schema.sql, supabase/seed.sql.
+Packages: @supabase/supabase-js, @supabase/ssr.
+Env: NEXT_PUBLIC_SUPABASE_URL, NEXT_PUBLIC_SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY.
