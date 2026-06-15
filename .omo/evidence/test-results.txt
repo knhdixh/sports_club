@@ -1,0 +1,56 @@
+bun test v1.3.14 (0d9b296a)
+
+__tests__/dummy.test.ts:
+(pass) test infrastructure > works [0.07ms]
+
+__tests__/auth/roles.test.ts:
+(pass) Roles & Permissions > Role Hierarchy > owner is above all roles [0.16ms]
+(pass) Roles & Permissions > Role Hierarchy > admin is above member [0.05ms]
+(pass) Roles & Permissions > Role Hierarchy > member is NOT above admin [0.04ms]
+(pass) Roles & Permissions > Role Hierarchy > self-equality holds [0.04ms]
+(pass) Roles & Permissions > hasRole > returns true when role matches [0.08ms]
+(pass) Roles & Permissions > hasRole > returns false when role does not match [0.04ms]
+(pass) Roles & Permissions > hasRole > checks clubs array for role match [0.10ms]
+(pass) Roles & Permissions > hasAnyRole > returns true if at least one role matches [0.04ms]
+(pass) Roles & Permissions > hasAnyRole > returns false if no roles match [0.04ms]
+(pass) Roles & Permissions > getRoleWeight > owner has the highest weight [0.06ms]
+(pass) Roles & Permissions > getRoleWeight > auditor has lower weight than admin [0.04ms]
+(pass) Roles & Permissions > Permission Guards > canManageClub allows only owner [0.07ms]
+(pass) Roles & Permissions > Permission Guards > canManageMembers allows owner and admin [0.18ms]
+(pass) Roles & Permissions > Permission Guards > canManageBilling allows owner and treasurer [0.09ms]
+(pass) Roles & Permissions > Permission Guards > canManageEvents allows owner, admin, coach [0.09ms]
+(pass) Roles & Permissions > Permission Guards > canViewAnalytics allows owner, admin, treasurer, auditor [0.15ms]
+
+__tests__/auth/tenant.test.ts:
+(pass) Tenant Detection > getClubSlug > extracts slug from /c/demo-fc/dashboard [1.59ms]
+(pass) Tenant Detection > getClubSlug > extracts slug from nested paths /c/tennis-club/events/123 [0.12ms]
+(pass) Tenant Detection > getClubSlug > returns null for non-club path [0.09ms]
+(pass) Tenant Detection > getClubSlug > returns null for empty /c/ [0.09ms]
+(pass) Tenant Detection > getClubSlug > extracts slug from subdomain [0.11ms]
+(pass) Tenant Detection > createTenantHeaders > returns x-club-slug and x-club-id headers [0.18ms]
+(pass) Tenant Detection > createTenantHeaders > throws error for invalid slug [0.11ms]
+
+__tests__/members/custom-fields.test.ts:
+(pass) Custom Fields Validation > validateCustomFieldSchema > text: string ok [0.91ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > text: number reject [0.21ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > number: number ok [2.90ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > number: string reject [0.07ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > date: ISO ok [0.16ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > date: garbage reject [0.06ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > boolean: true/false ok [0.07ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > boolean: string reject [0.04ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > select: valid option ok [0.04ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > select: invalid option reject [0.03ms]
+(pass) Custom Fields Validation > validateCustomFieldSchema > unknown type: false [0.03ms]
+
+__tests__/billing/amount.test.ts:
+(pass) Billing Utils > getStripePrice > EUR cents (10.00 → 1000) [0.05ms]
+(pass) Billing Utils > getStripePrice > USD cents (5.99 → 599) [0.04ms]
+(pass) Billing Utils > getStripePrice > zero-decimal JPY (500 → 500) [0.04ms]
+(pass) Billing Utils > getStripePrice > zero amounts (0 → 0) [0.04ms]
+(pass) Billing Utils > getStripePrice > rounding (10.999 → 1100) [0.03ms]
+
+ 40 pass
+ 0 fail
+ 61 expect() calls
+Ran 40 tests across 5 files. [273.00ms]

@@ -14,11 +14,7 @@ export const EMAIL_FROM =
 
 const resendApiKey = process.env.RESEND_API_KEY;
 
-if (!resendApiKey) {
-  throw new Error("RESEND_API_KEY is required to send email.");
-}
-
-const resend = new Resend(resendApiKey);
+const resend = resendApiKey ? new Resend(resendApiKey) : null;
 
 export type EmailTemplateName =
   | "verification"
@@ -117,6 +113,12 @@ export async function sendEmail<T extends EmailTemplateName>({
     }
   })();
 
+  if (!resend) {
+    console.warn("RESEND_API_KEY is not set. Email would have been sent:", { to, subject, template });
+    return { data: null, error: new Error("RESEND_API_KEY is not set") };
+  }
+
+  if (!resend) { console.warn("Email not sent because RESEND_API_KEY is missing"); return null; }
   return resend.emails.send({
     from: EMAIL_FROM,
     to,

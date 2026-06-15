@@ -1,0 +1,26 @@
+Task 3 database schema verification
+
+Files changed:
+- supabase/migrations/00001_core_schema.sql
+- src/lib/db-types.ts
+
+Migration verification:
+- Command: bun run db:migrate
+- Result: success
+- Output: Applying migration 00001_core_schema.sql... Local database is up to date.
+
+TypeScript verification:
+- Command: bun run typecheck
+- Result: success
+
+LSP diagnostics:
+- src/lib/db-types.ts: no diagnostics found
+- supabase/migrations/00001_core_schema.sql: no SQL LSP configured in this workspace
+
+Schema contents:
+- 19 required tables created
+- RLS enabled on all 19 tables
+- updated_at trigger applied to all tables with updated_at column
+- audit_log trigger applied to members, invoices, registrations, events, courses
+- auth.users insert trigger creates public.users rows
+- member count refresh function and members trigger added

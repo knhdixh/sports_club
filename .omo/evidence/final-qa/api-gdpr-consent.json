@@ -1,0 +1,1 @@
+{"error":{"code":"VALIDATION_ERROR","message":"Invalid consent payload","details":{"issues":"[{\"expected\":\"string\",\"code\":\"invalid_type\",\"path\":[\"memberId\"],\"message\":\"Invalid input\"},{\"code\":\"invalid_value\",\"values\":[\"privacy_policy\",\"data_processing\",\"marketing\"],\"path\":[\"type\"],\"message\":\"Invalid input\"}]"}}}
